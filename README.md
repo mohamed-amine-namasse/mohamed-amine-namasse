@@ -18,7 +18,7 @@
 > - 🚙 I’m currently working on web development technologies like `React`.
 
 > [!IMPORTANT]
-> - 📚 I’m currently learning **Astro ,Tauri** 😅
+> - 📚 I’m currently learning **Astro ,Tauri** 
 
 
 > [!WARNING]  
